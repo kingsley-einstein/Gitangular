@@ -1,0 +1,1 @@
+The front-end for the Gitangular project

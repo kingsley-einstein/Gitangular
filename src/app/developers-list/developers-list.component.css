@@ -1,0 +1,32 @@
+.list ul {
+    display: flex;
+    flex-flow: row wrap;
+    padding: 12px;
+}
+
+mat-card {
+    max-width: 300px;
+    max-height: 400px;
+    margin: 10px;
+}
+
+mat-card-content {
+    padding: 12px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 12px;
+}
+
+.img-holder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media screen and (max-width: 900px) {
+    .list ul {
+        flex-flow: column wrap;
+    }
+}
